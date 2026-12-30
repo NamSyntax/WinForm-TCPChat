@@ -91,3 +91,6 @@ async fn main() -> Result<()> {
     }
     result
 }
+
+#[cfg(test)]
+mod tests;

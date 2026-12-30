@@ -361,3 +361,7 @@ pub async fn run(
     }
     Ok(())
 }
+
+#[cfg(test)]
+#[path = "ui_tests.rs"]
+mod tests;
